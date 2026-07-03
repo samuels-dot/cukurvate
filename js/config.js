@@ -29,7 +29,7 @@ window.SITE_CONFIG = {
   //  3) ja abi tukši — forma atver WhatsApp ar aizpildītu ziņu
   form: {
     appsScriptEndpoint: "",
-    formspreeEndpoint: "https://formspree.io/f/mwvdwoen"
+    // formspreeEndpoint: "https://formspree.io/f/mwvdwoen"
   },
 
   // ---- GOOGLE INTEGRĀCIJAS ----

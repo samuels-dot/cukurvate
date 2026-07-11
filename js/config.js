@@ -47,11 +47,11 @@ window.SITE_CONFIG = {
   // Kad būs fotogrāfa bildes — vienkārši aizstāj failus assets/ mapē
   // (ar tiem pašiem nosaukumiem) vai nomaini ceļus šeit.
   images: {
-    hero: "assets/hero.jpg",
+    hero: "assets/cukurvate-hero.webp",
     gallery: [
-      "assets/gallery-1.jpg",
-      "assets/gallery-2.jpg",
-      "assets/gallery-3.jpg"
+      "assets/g1.jpg",
+      "assets/g2.jpg",
+      "assets/g3.jpg"
     ]
   },
 
@@ -62,14 +62,14 @@ window.SITE_CONFIG = {
       name: { lv: "Diennakts", en: "24 hours" },
       price: "€40",
       includes: {
-        lv: ["Cukurvates aparāts", "1 kg krāsainā cukura (~50 porcijas)", "50 kociņi", "Instruktāža saņemot"],
-        en: ["Cotton candy machine", "1 kg of colored sugar (~50 servings)", "50 sticks", "Instructions at pickup"]
+        lv: ["Cukurvates aparāts", "Instruktāža saņemot"],
+        en: ["Cotton candy machine",  "Instructions at pickup"]
       }
     },
     {
       featured: false,
       name: { lv: "Papildu cukurs", en: "Extra sugar" },
-      price: "+€8",
+      price: "+€5",
       includes: {
         lv: ["1 kg krāsainā cukura", "Rozā, zila vai dzeltena krāsa", "+50 kociņi iekļauti"],
         en: ["1 kg of colored sugar", "Pink, blue or yellow", "+50 sticks included"]
